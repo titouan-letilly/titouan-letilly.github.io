@@ -1,0 +1,23 @@
+# Titouan Letilly
+
+> Portfolio de Titouan Letilly, chargé de communication et marketing digital en alternance chez StonArt (Saint-Herblain, près de Nantes) depuis novembre 2026, et étudiant en Bachelor Création Numérique à MyDigitalSchool Nantes.
+
+Compétences : réseaux sociaux, identité visuelle, print, UX/UI, WordPress, photo, vidéo, IA générative. SURSIS // 48 est un festival fictif, créé avec Mathéo Brousseau pour un projet d'école.
+
+## Pages principales
+
+- [Qui est Titouan Letilly ?](https://titouan-letilly.github.io/titouan-letilly/): fiche courte, parcours, compétences, projets et résultats
+- [Accueil](https://titouan-letilly.github.io/): tous les projets
+- [À propos](https://titouan-letilly.github.io/a-propos/): parcours et savoir-faire détaillés
+- [Visite 3D](https://titouan-letilly.github.io/visite-3d/): sept projets à visiter en 3D
+
+## Études de cas
+
+- [StonArt](https://titouan-letilly.github.io/projets/stonart/): communication en alternance, 7 publications par semaine
+- [Chez GAB](https://titouan-letilly.github.io/projets/chez-gab/): stage en pizzeria, 880 contacts et première campagne e-mail
+- [SURSIS // 48](https://titouan-letilly.github.io/projets/sursis-48/): site et acquisition d'un festival fictif
+- [Pokéxpand](https://titouan-letilly.github.io/projets/pokexpand/): sa marque d'accessoires pour cartes Pokémon
+- [UPkraft](https://titouan-letilly.github.io/projets/upkraft/): salle de sport recyclée, premier de la promo
+- [Vent d'Ouest](https://titouan-letilly.github.io/projets/vent-d-ouest/): mascottes et identité d'une association
+- [Du classique au hangar](https://titouan-letilly.github.io/projets/du-classique-au-hangar/): charte et réseaux d'un festival nantais
+- [Coulisses de la visite 3D](https://titouan-letilly.github.io/projets/visite-3d/): direction de Titouan Letilly, réalisation avec Claude
