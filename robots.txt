@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://titouan-letilly.github.io/sitemap.xml
