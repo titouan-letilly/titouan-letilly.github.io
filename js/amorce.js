@@ -2,6 +2,22 @@
    La page arrive déjà écrite en HTML ; ce fichier prépare la version animée, puis prend le relais sans saut. */
 (function () {
   var P = window.__PAGE; if (!P) return;
+  /* images : chaque écran reçoit la taille qu'il lui faut, l'original reste servi aux grands écrans */
+  var SZ = window.__SZ, actif = !!SZ, poser = Element.prototype.setAttribute;
+  function jeu(s, t) { var b = '/images/petit/' + s.slice(8).replace(/\./g, '-') + '-'; return t[1].map(function (w) { return b + w + '.webp ' + w + 'w'; }).concat(s + ' ' + t[0] + 'w').join(', '); }
+  if (SZ) {
+    Element.prototype.setAttribute = function (n, v) {
+      if (n === 'src' && this.tagName === 'IMG') {
+        var t = actif && SZ[v];
+        if (t) { poser.call(this, 'sizes', t[2]); poser.call(this, 'srcset', jeu(v, t)); }
+        else if (this.hasAttribute('srcset')) { this.removeAttribute('srcset'); this.removeAttribute('sizes'); }
+      }
+      return poser.call(this, n, v);
+    };
+    /* une image agrandie par un filtre ou un clic repasse à une taille plus grande */
+    var ajuste = function () { document.querySelectorAll('#dc-pret img[srcset]').forEach(function (m) { var w = Math.ceil(m.getBoundingClientRect().width); if (w > 40 && w > (m.__l || 0) && m.currentSrc.indexOf('/petit/') > 0) { var c = +m.currentSrc.replace(/^.*-(\d+)\.webp$/, '$1'); if (c < w * Math.min(window.devicePixelRatio || 1, 3) * .8) { m.__l = w; m.sizes = w + 'px'; } } }); };
+    ['click', 'resize', 'keyup'].forEach(function (n) { window.addEventListener(n, function () { clearTimeout(ajuste.t); ajuste.t = setTimeout(ajuste, 700); }, { passive: true }); });
+  }
   var pre = !!window.__PRE, d = document, fige = '\n;Component.prototype.componentDidMount=function(){};';
   var C = window.__COUV || {}, res = {}, blobs = {};
   Object.keys(C).forEach(function (k) {
@@ -24,7 +40,7 @@
     try {
       if (same) { var ix = new Map(); for (i = 0; i < a.length; i++) ix.set(a[i], b[i]); d.getAnimations().forEach(function (n) { var e = n.effect && n.effect.target; if (n.timeline === doc && e && ix.has(e)) { var k = ix.get(e); if (!temps.has(k)) temps.set(k, {}); temps.get(k)[(n.effect.pseudoElement || '') + '|' + (n.animationName || '')] = n.currentTime; } }); }
     } catch (e) { }
-    page.remove(); att.id = 'dc-pret';
+    page.remove(); att.id = 'dc-pret'; actif = false;
     if (Math.abs(window.scrollY - y) > 1) window.scrollTo({ top: y, behavior: 'instant' });
     try {
       d.getAnimations().forEach(function (n) { var e = n.effect && n.effect.target; if (n.timeline !== doc || !e || !r.contains(e)) return; var m = temps.get(e), k = (n.effect.pseudoElement || '') + '|' + (n.animationName || ''); if (m && m[k] != null) n.currentTime = m[k]; });
