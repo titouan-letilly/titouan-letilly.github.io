@@ -21,3 +21,4 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://titouan-letilly.github.io/sitemap.xml
+Sitemap: https://titouan-letilly.github.io/plan-du-site.txt
