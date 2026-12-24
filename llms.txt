@@ -4,20 +4,36 @@
 
 Compétences : réseaux sociaux, identité visuelle, print, UX/UI, WordPress, photo, vidéo, IA générative. SURSIS // 48 est un festival fictif, créé avec Mathéo Brousseau pour un projet d'école.
 
+## Repères
+
+- Métier : chargé de communication et marketing digital, en alternance (contrat de 2 ans)
+- Entreprise : StonArt, enduit Décopierre®, Saint-Herblain
+- Formation : Bachelor Création Numérique, MyDigitalSchool Nantes ; Bac STI2D, Lycée Aristide Briand
+- Expérience : stage de 40 jours à la pizzeria Chez GAB, à Nantes, d'avril à juin 2026 ; employé polyvalent le week-end à la supérette Utile de Saint-André-des-Eaux, depuis mars 2025
+- Langues : français, anglais (niveau B2)
+- Profils : [LinkedIn](https://www.linkedin.com/in/titouan-letilly/), [Instagram](https://www.instagram.com/titouan_letilly/), [GitHub](https://github.com/Titouanltl)
+
+## Compétences
+
+- Communication et réseaux sociaux : ligne éditoriale, planning, posts, stories et vidéos courtes sur Instagram, TikTok, Facebook et Pinterest, e-mailing
+- Design et print : logo, charte graphique, affiches, menus, illustration et mascottes, avec Photoshop, Illustrator, InDesign et Canva
+- Web et UX/UI : wireframes et maquettes Figma, WordPress, Elementor, HTML, CSS, JavaScript, audit SEO
+- Photo et vidéo : prise de vue, tournage, retouche Lightroom, montage Premiere Pro et CapCut
+- IA générative : Midjourney, Claude, ChatGPT, Gemini et ElevenLabs, avec un usage déclaré projet par projet
+
 ## Pages principales
 
-- [Qui est Titouan Letilly ?](https://titouan-letilly.github.io/titouan-letilly/): fiche courte, parcours, compétences, projets et résultats
-- [Accueil](https://titouan-letilly.github.io/): tous les projets
+- [Titouan Letilly, portfolio](https://titouan-letilly.github.io/): page principale, qui il est, tous ses projets et ses résultats
 - [À propos](https://titouan-letilly.github.io/a-propos/): parcours et savoir-faire détaillés
 - [Visite 3D](https://titouan-letilly.github.io/visite-3d/): sept projets à visiter en 3D
 
 ## Études de cas
 
-- [StonArt](https://titouan-letilly.github.io/projets/stonart/): communication en alternance, 7 publications par semaine
-- [Chez GAB](https://titouan-letilly.github.io/projets/chez-gab/): stage en pizzeria, 880 contacts et première campagne e-mail
-- [SURSIS // 48](https://titouan-letilly.github.io/projets/sursis-48/): site et acquisition d'un festival fictif
-- [Pokéxpand](https://titouan-letilly.github.io/projets/pokexpand/): sa marque d'accessoires pour cartes Pokémon
-- [UPkraft](https://titouan-letilly.github.io/projets/upkraft/): salle de sport recyclée, premier de la promo
-- [Vent d'Ouest](https://titouan-letilly.github.io/projets/vent-d-ouest/): mascottes et identité d'une association
-- [Du classique au hangar](https://titouan-letilly.github.io/projets/du-classique-au-hangar/): charte et réseaux d'un festival nantais
-- [Coulisses de la visite 3D](https://titouan-letilly.github.io/projets/visite-3d/): direction de Titouan Letilly, réalisation avec Claude
+- [StonArt](https://titouan-letilly.github.io/projets/stonart/): en alternance, 7 publications par semaine en décembre 2026, contre 4 à son arrivée en novembre, 4 réseaux actifs au lieu de 2, et une application pour les commerciaux
+- [Chez GAB](https://titouan-letilly.github.io/projets/chez-gab/): en stage, une base de 880 contacts clients, la première campagne e-mail de la pizzeria, Instagram, menus et affiches
+- [SURSIS // 48](https://titouan-letilly.github.io/projets/sursis-48/): projet d'école avec Mathéo Brousseau, le site de 16 pages d'un festival fictif, codé avec Claude, et sa stratégie d'acquisition
+- [Pokéxpand](https://titouan-letilly.github.io/projets/pokexpand/): sa marque d'accessoires faits main pour cartes Pokémon, visuels, retouche, impression, découpe et envoi, avec de premières ventes
+- [UPkraft](https://titouan-letilly.github.io/projets/upkraft/): projet de fin de première année, premier de la promo, 17,80/20
+- [Vent d'Ouest](https://titouan-letilly.github.io/projets/vent-d-ouest/): concours inter-écoles, mascottes, logo et identité d'une association de sport pour personnes en situation de handicap mental
+- [Du classique au hangar](https://titouan-letilly.github.io/projets/du-classique-au-hangar/): projet de groupe, charte et posts d'un festival nantais, proposition retenue parmi trois
+- [Coulisses de la visite 3D](https://titouan-letilly.github.io/projets/visite-3d/): visite 3D de ce portfolio, dirigée par Titouan Letilly et réalisée avec Claude
