@@ -1,4 +1,4 @@
-# Prévient Bing et les moteurs compatibles IndexNow à chaque mise à jour du site
+# Prévient Bing, Yandex, Seznam, Naver et Yep (protocole IndexNow) à chaque mise à jour du site
 name: IndexNow
 on:
   push:
@@ -13,6 +13,9 @@ jobs:
           sleep 120
           SITE=https://titouan-letilly.github.io
           CLE=c7f1e0a94b6d4d2f9a3e58b21d70c6e4
-          curl -fsS "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -s --arg k "$CLE" --arg s "$SITE" '{host:"titouan-letilly.github.io",key:$k,keyLocation:($s+"/"+$k+".txt"),urlList:.}' > corps.json
-          curl -sS -o reponse.txt -w "Réponse IndexNow : %{http_code}\n" -X POST -H "Content-Type: application/json; charset=utf-8" --data @corps.json https://api.indexnow.org/indexnow
-          cat reponse.txt
+          { curl -fsS "$SITE/sitemap.xml"; curl -fsS "$SITE/anciennes-adresses.xml" || true; } | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -s --arg k "$CLE" --arg s "$SITE" '{host:"titouan-letilly.github.io",key:$k,keyLocation:($s+"/"+$k+".txt"),urlList:.}' > corps.json
+          jq '.urlList | length' corps.json
+          for M in api.indexnow.org www.bing.com yandex.com search.seznam.cz searchadvisor.naver.com indexnow.yep.com; do
+            curl -sS -m 30 -o reponse.txt -w "$M : %{http_code}\n" -X POST -H "Content-Type: application/json; charset=utf-8" --data @corps.json "https://$M/indexnow" || true
+            head -c 300 reponse.txt 2>/dev/null; echo; rm -f reponse.txt
+          done

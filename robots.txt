@@ -22,3 +22,4 @@ Allow: /
 
 Sitemap: https://titouan-letilly.github.io/sitemap.xml
 Sitemap: https://titouan-letilly.github.io/plan-du-site.txt
+Sitemap: https://titouan-letilly.github.io/anciennes-adresses.xml
