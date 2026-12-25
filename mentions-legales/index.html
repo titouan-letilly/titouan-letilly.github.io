@@ -40,7 +40,7 @@ header nav{display:flex;gap:24px;font-size:15px}header nav a{color:inherit;text-
 main{flex:1;padding-top:72px;padding-bottom:88px}h1,h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:500;letter-spacing:-.03em;line-height:1.05;margin:0}h1{font-size:clamp(40px,5vw,64px)}h2{font-size:26px;letter-spacing:-.02em;margin:44px 0 10px}p{margin:0 0 12px;max-width:44rem}.gris{color:#5E5852}
 .b{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:8px;background:#D42044;color:#fff;font-weight:500;text-decoration:none}.b:hover{background:#B81A3A}.b2{background:#E8E7E0;color:#2B2826}.b2:hover{background:#DEDCD3}.r{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.lead{font-size:21px;line-height:1.5;margin-top:22px}.lead strong,li strong{font-weight:500}.duo{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px 72px;align-items:center}.duo img{width:100%;height:auto;border:4px solid #2B2826;box-shadow:16px 16px 0 #D42044}dl{display:grid;grid-template-columns:140px minmax(0,1fr);gap:8px 24px;margin:0;max-width:52rem}dt{color:#5E5852}dd{margin:0}ul{margin:0;padding-left:20px;max-width:52rem}li{margin:0 0 10px;padding-left:4px}li::marker{color:#D42044}
 footer{padding-top:24px;padding-bottom:28px;font-size:14px;color:#5E5852}footer a{color:inherit}
-@media (hover:none),(pointer:coarse),(max-width:700px){footer a,header nav a{display:inline-flex;align-items:center;min-height:44px}footer a{padding:0 6px}}@media (max-width:600px){header div,main,footer{padding-left:20px;padding-right:20px}main{padding-top:48px}.duo{grid-template-columns:1fr}.duo img{max-width:260px}dl{grid-template-columns:1fr!important}dt{margin-top:10px}header nav{gap:16px}.x{display:none}}@media (max-width:420px){.y{display:none}}
+@media (hover:none),(pointer:coarse),(max-width:700px){footer a,header nav a{display:inline-flex;align-items:center;min-height:44px}footer a{padding:0 6px;margin:0 -6px}}@media (max-width:600px){header div,main,footer{padding-left:20px;padding-right:20px}main{padding-top:48px}.duo{grid-template-columns:1fr}.duo img{max-width:260px}dl{grid-template-columns:1fr!important}dt{margin-top:10px}header nav{gap:16px}.x{display:none}}@media (max-width:420px){.y{display:none}}
 </style>
 </head>
 <body>
@@ -61,6 +61,6 @@ footer{padding-top:24px;padding-bottom:28px;font-size:14px;color:#5E5852}footer 
 <p>Sauf mention contraire, les créations présentées ont été réalisées par Titouan Letilly, seul ou avec les personnes citées sur chaque projet. Merci de demander l'autorisation avant de les réutiliser.</p>
 <p>Les marques et logos cités appartiennent à leurs propriétaires. Les projets Red Bull, Samsung, The Walking Dead et Jolies Villes sont des exercices d'école, sans partenariat avec ces marques. SURSIS // 48 et sa programmation sont fictifs.</p>
 </main>
-<footer>© 2026 <a href="/">Titouan Letilly</a> · Nantes · <a href="/mentions-legales/">Mentions légales</a></footer>
+<footer>© 2026 <a href="/">Titouan Letilly</a> · Nantes<span class="y"> · </span><a href="/mentions-legales/">Mentions légales</a></footer>
 </body>
 </html>
