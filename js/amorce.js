@@ -15,7 +15,7 @@
       return poser.call(this, n, v);
     };
     /* une image agrandie par un filtre ou un clic repasse à une taille plus grande */
-    var ajuste = function () { document.querySelectorAll('#dc-pret img[srcset]').forEach(function (m) { var w = Math.ceil(m.getBoundingClientRect().width); if (w > 40 && w > (m.__l || 0) && m.currentSrc.indexOf('/petit/') > 0) { var c = +m.currentSrc.replace(/^.*-(\d+)\.webp$/, '$1'); if (c < w * Math.min(window.devicePixelRatio || 1, 3) * .8) { m.__l = w; m.sizes = w + 'px'; } } }); };
+    var ajuste = function () { document.querySelectorAll('#dc-pret img[srcset]').forEach(function (m) { var w = Math.ceil(m.getBoundingClientRect().width); if (w > 40 && w > (m.__l || 0) && m.currentSrc.indexOf('/petit/') > 0) { var c = +m.currentSrc.replace(/^.*-(\d+)\.webp$/, '$1'); if (c < w * Math.min(window.devicePixelRatio || 1, 3) * .55) { m.__l = w; m.sizes = w + 'px'; } } }); };
     ['click', 'resize', 'keyup'].forEach(function (n) { window.addEventListener(n, function () { clearTimeout(ajuste.t); ajuste.t = setTimeout(ajuste, 700); }, { passive: true }); });
   }
   var pre = !!window.__PRE, d = document, fige = '\n;Component.prototype.componentDidMount=function(){};';

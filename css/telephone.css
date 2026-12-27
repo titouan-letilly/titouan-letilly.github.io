@@ -83,9 +83,8 @@ html.k-fige,html.k-fige body{overflow:hidden!important}
 /* ---------- autres projets : mêmes cartes que les projets principaux ---------- */
 .k-opgrid{grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
 .k-opgrid>.k-wide{grid-column:auto!important}
-.k-opgrid .k-opcard{flex-direction:row!important;align-items:center;gap:14px!important;padding:10px!important}
-.k-opcard>.k-opcov{flex:0 0 116px;min-width:0}.k-opcard>.k-opcov+div{flex:1 1 0!important;min-width:0;padding:0!important;gap:6px!important}
-.k-opcard .k-play{width:36px!important;height:36px!important}.k-opcard .k-play svg{width:16px;height:16px}
+.k-opgrid .k-opcard{flex-direction:row!important;align-items:center;gap:12px!important;padding:7px!important}
+.k-opcard>.k-opcov{flex:0 0 124px;min-width:0}.k-opcard>.k-opcov+div{flex:1 1 0!important;min-width:0;padding:3px 0!important;gap:6px!important}
 .k-opcard p{line-height:1.35!important}.k-opcard h3{font-size:19px!important;line-height:1.2!important}.k-opcard h3+p{font-size:15px!important;margin-top:3px!important}
 .k-opm{width:100%;min-height:48px!important;justify-content:center;margin-top:12px!important}
 
@@ -94,7 +93,6 @@ html.k-fige,html.k-fige body{overflow:hidden!important}
 /* le cadre de sélection ne déborde plus sur la carte voisine */
 .k-pick::after,.k-opcard.k-pick::after{inset:-3px!important}
 .k-pick::before,.k-opcard.k-pick::before{inset:-5px!important;background-size:7px 7px!important}
-.k-opcard.k-pick::after{border-radius:18px!important}
 .k-mas>figure{order:var(--om,0)}
 
 /* ---------- visite virtuelle de la maquette UPkraft ---------- */
@@ -111,3 +109,11 @@ footer div:has(>.k-socb){width:100%;gap:14px!important}
 #contact div:has(>.k-flogo){margin-top:48px!important}
 #contact h2 .k-under{white-space:nowrap}
 }
+
+/* ---------- bouton « Animations » du menu et mode calme ---------- */
+.k-calm{display:inline-flex;align-items:center;gap:10px;align-self:flex-end;min-height:44px;margin:-49px 0 0;padding:0;border:0;background:none;color:#2B2826;font:500 15px/1 Geist,system-ui,sans-serif;cursor:pointer}
+.k-calm i{position:relative;flex:none;width:42px;height:24px;box-sizing:border-box;border:1.5px solid #2B2826;transition:background-color 160ms ease}.k-calm i::after{content:'';position:absolute;left:3px;top:3px;width:15px;height:15px;background:#5E5852;transition:transform 160ms ease,background-color 160ms ease}
+.k-calm[aria-checked=true] i::after{transform:translateX(18px);background:#D42044}.k-calm:focus-visible{outline:2px solid #D42044;outline-offset:4px}
+@media (max-width:374px),(max-height:500px){.k-calm{align-self:flex-start;margin:0}}
+@media (prefers-reduced-motion:reduce){.k-calm{display:none}}
+html.k-calme{scroll-behavior:auto}html.k-calme *,html.k-calme ::before,html.k-calme ::after{animation:none!important;transition:none!important}html.k-calme .cv-wait *{opacity:1!important}

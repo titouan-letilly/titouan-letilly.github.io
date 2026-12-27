@@ -9,7 +9,7 @@
 
   /* fenêtre ouverte : la page derrière ne défile plus, et le bouton retour du téléphone ferme la fenêtre au lieu de quitter la page */
   function verifie() {
-    var f = fenetre(), p = f && f.querySelector('.k-palin');
+    var f = fenetre(), p = f && f.querySelector('.k-palin'); if (f) bouton();
     if (gros && !gros.isConnected) gros = null;
     if (p && window.innerWidth <= 700) p.placeholder = 'Un projet, un outil…';
     if (f && !ouvert) {
@@ -25,6 +25,20 @@
       retour = null;
     }
     ouvert = f;
+  }
+  /* bouton « Animations » du menu : on peut tout mettre en pause, et le choix est gardé sur l'appareil */
+  function calme() { return H.classList.contains('k-calme'); }
+  try { if (localStorage.getItem('animations') === 'non') H.classList.add('k-calme'); } catch (e) { }
+  function bouton() {
+    var z = d.querySelector('#dc-pret .k-mnfoot'), b; if (!z || z.querySelector('.k-calm')) return;
+    b = d.createElement('button'); b.type = 'button'; b.className = 'k-calm'; b.setAttribute('role', 'switch'); b.setAttribute('aria-checked', String(!calme()));
+    b.innerHTML = '<span>Animations</span><i aria-hidden="true"></i>';
+    b.addEventListener('click', function (e) {
+      e.stopPropagation(); var non = !calme(); H.classList.toggle('k-calme', non); b.setAttribute('aria-checked', String(!non));
+      if (non && actif) { eteint(actif); actif = null; }
+      try { localStorage.setItem('animations', non ? 'non' : 'oui'); } catch (x) { }
+    });
+    z.appendChild(b);
   }
   /* un point médian ne se retrouve jamais seul en début de ligne */
   function points(z) {
@@ -95,10 +109,11 @@
      Deux éléments côte à côte se passent le relais, de gauche à droite. */
   var viv = '', vus = new Set(), pris = new WeakSet(), actif = null, io = null, demande = 0, repos, dY = 0, dT = 0, vite = 0;
   var GARDE = '.k-phones,.k-ctxs li';
-  function allume(el) { el.classList.add('k-on'); [].forEach.call(el.querySelectorAll(viv), function (x) { x.classList.add('k-on'); }); }
-  function eteint(el) { if (el.matches(GARDE)) return; el.classList.remove('k-on'); [].forEach.call(el.querySelectorAll('.k-on'), function (x) { x.classList.remove('k-on'); }); }
+  function dit(n, el) { d.dispatchEvent(new CustomEvent(n, { detail: el })); }
+  function allume(el) { dit('k-centre', el); el.classList.add('k-on'); [].forEach.call(el.querySelectorAll(viv), function (x) { x.classList.add('k-on'); }); }
+  function eteint(el) { dit('k-parti', el); if (el.matches(GARDE)) return; el.classList.remove('k-on'); [].forEach.call(el.querySelectorAll('.k-on'), function (x) { x.classList.remove('k-on'); }); }
   function centre() {
-    demande = 0; if (H.classList.contains('k-fige')) return;
+    demande = 0; if (H.classList.contains('k-fige') || calme()) return;
     var h = window.innerHeight, W = H.clientWidth, y = Math.max(0, window.scrollY), fin = Math.max(0, H.scrollHeight - h - y), now = performance.now();
     if (dT) vite = now - dT > 90 ? 0 : Math.abs(y - dY) / Math.max(1, now - dT) * .5 + vite * .5;
     dY = y; dT = now;
