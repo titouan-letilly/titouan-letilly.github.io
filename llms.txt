@@ -37,3 +37,16 @@ Compétences : réseaux sociaux, identité visuelle, print, UX/UI, WordPress, ph
 - [Vent d'Ouest](https://titouan-letilly.github.io/projets/vent-d-ouest/): concours inter-écoles, mascottes, logo et identité d'une association de sport pour personnes en situation de handicap mental
 - [Du classique au hangar](https://titouan-letilly.github.io/projets/du-classique-au-hangar/): projet de groupe, charte et posts d'un festival nantais, proposition retenue parmi trois
 - [Coulisses de la visite 3D](https://titouan-letilly.github.io/projets/visite-3d/): visite 3D de ce portfolio, dirigée par Titouan Letilly et réalisée avec Claude
+
+## Autres créations
+
+Visibles sur la [page d'accueil](https://titouan-letilly.github.io/#projets), dans « Encore plus de créations ».
+
+- TOTEM (MyDigitalWeek, 2025) : diriger l'IA comme un shooting. Pendant la MyDigitalWeek, créer de A à Z l'univers d'un parfum fictif, « L'Essence Sauvage », pour tester jusqu'où l'IA générative peut porter une campagne haut de gamme. Outils : Midjourney, Photoshop, Canva.
+- Red Bull (projet de groupe, 2026) : une canette, une lumière. Mener toute la chaîne de production d'une image publicitaire pour Red Bull, de l'idée créative au fichier final, en autonomie et en équipe. Outils : Appareil hybride, Éclairage studio, Lightroom, Photoshop.
+- Jolies Villes (projet de cours, 2025) : refondre un site de voyage. Moderniser le site de Jolies Villes pour améliorer l'expérience et l'image de la marque, de l'organisation des pages jusqu'au prototype final. Outils : Figma, Illustrator.
+- The Walking Dead (projet de cours, 2026) : une affiche de série en photomontage. Concevoir une affiche de film ou de série qui respecte les codes du cinéma. J'ai choisi The Walking Dead pour faire passer la survie et la tension en une seule image. Outils : Photoshop.
+- FAUVES (projet de cours, 2026) : une affiche et une brochure de festival. Mettre en page la couverture-affiche et la brochure de FAUVES, le festival des créations émergentes du TU Nantes : l'appel à projets, les critères de sélection et les contacts. Outils : InDesign, Photoshop.
+- La Grosse Pomme (projet de cours, 2026) : trois affiches sur New York. Composer trois affiches éditoriales autour de New York, en faisant travailler ensemble le texte et l'image. Outils : InDesign, Photoshop, Illustrator.
+- Samsung Galaxy Watch7 (projet de groupe, 2026) : une pub vidéo, du brief au montage. Le sujet : réaliser une publicité qui met en avant un objet et ses fonctionnalités. Nous avons choisi la Samsung Galaxy Watch7, à travers l'histoire d'un homme en retard à son rendez-vous galant, que sa montre aide à arriver à temps. Outils : Premiere Pro.
+- UI design (projet de cours, 2026) : un site de vente de boissons, du zoning à la maquette. Imaginer un site de vente de boissons et concevoir sa page d'accueil et sa page d'achat, du zoning à la maquette interactive. Outils : Figma.

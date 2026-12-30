@@ -14,6 +14,7 @@ User-agent: Google-Extended
 User-agent: Applebot
 User-agent: Applebot-Extended
 User-agent: Bingbot
+User-agent: Qwantbot
 User-agent: DuckAssistBot
 User-agent: MistralAI-User
 User-agent: meta-externalagent
